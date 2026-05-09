@@ -1,0 +1,76 @@
+# Diego-themed handles: short, simple, easy to pronounce.
+# X allows 4-15 chars (letters/digits/underscore). 5+ is the practical minimum.
+
+# the name itself + tight variants
+diego
+ddieg
+dyego
+dieg0
+diiego
+dieggo
+diegoo
+diegoh
+diegz
+diegx
+diegy
+
+# trims & tweaks (still readable as "Diego")
+diga
+digo
+dego
+deggo
+diggo
+diigo
+dygo
+dygos
+
+# initial + suffix
+dgo
+dgoz
+deg
+dego
+dogi
+
+# warm short two-syllable picks
+dio
+dios
+dion
+diox
+dion_
+dion0
+dior
+dani
+dano
+deno
+demi
+dexi
+dex0
+duno
+
+# nickname-style
+diegoit
+diegoxx
+heydiego
+yodiego
+soydiego
+diegodev
+diegolab
+diegoeng
+diegohq
+
+# 5-char "name-shaped" combos that sound natural
+zego
+nego
+mego
+pego
+rego
+kego
+lego
+sego
+tego
+vego
+
+# ItiOS / project tie-ins (since this lives in the ItiOS repo)
+itidiego
+diegoiti
+itidie
